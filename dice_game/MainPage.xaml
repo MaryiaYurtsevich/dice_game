@@ -1,0 +1,91 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="dice_game.MainPage"
+             Shell.BackgroundColor="#6200EE"
+             Shell.TitleColor="White">
+
+    <ScrollView>
+        <VerticalStackLayout 
+            Padding="0"
+            Spacing="10"
+            Margin="0"
+            BackgroundColor="#F5F5DC">
+
+            <Label
+            Text="Gra w kości. Autor 09262811089"
+            BackgroundColor="#A52A2A"
+            TextColor="White"
+            FontSize="24"
+            HorizontalOptions="Fill"
+            Padding="5"/>
+
+            <Button
+            x:Name="RollButton"
+            Text="RZUĆ KOŚĆMI"
+            BackgroundColor="#D2691E"
+            TextColor="White"
+            HorizontalOptions="Center"
+            Clicked="RollButton_Clicked"/>
+
+            <HorizontalStackLayout
+            BackgroundColor="White"
+            HorizontalOptions="Fill"
+            Padding="5">
+
+                <Image x:Name="Dice1"
+                   Source="question.jpg"
+                   HeightRequest="60"
+                   Margin="9"/>
+
+                <Image x:Name="Dice2"
+                   Source="question.jpg"
+                   HeightRequest="60"
+                   Margin="9"/>
+
+                <Image x:Name="Dice3"
+                   Source="question.jpg"
+                   HeightRequest="60"
+                   Margin="9"/>
+
+                <Image x:Name="Dice4"
+                   Source="question.jpg"
+                   HeightRequest="60"
+                   Margin="9"/>
+
+                <Image x:Name="Dice5"
+                   Source="question.jpg"
+                   HeightRequest="60"
+                   Margin="9"/>
+            </HorizontalStackLayout>
+
+            <Label
+            Text="Wynik tego losowania:"
+            HorizontalOptions="Center"/>
+
+            <Label
+            x:Name="RoundResultLabel"
+            Text="0"
+            HorizontalOptions="Center"/>
+
+            <Label
+            Text="Wynik gry:"
+            HorizontalOptions="Center"/>
+
+            <Label
+            x:Name="GameResultLabel"
+            Text="0"
+            HorizontalOptions="Center"/>
+
+            <Button
+            Text="RESETUJ WYNIK"
+            BackgroundColor="#D2691E"
+            TextColor="White"
+            HorizontalOptions="Center"
+            Clicked="ResetButton_Clicked"/>
+
+        </VerticalStackLayout>
+
+    </ScrollView>
+
+</ContentPage>
